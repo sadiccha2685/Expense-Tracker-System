@@ -1,0 +1,38 @@
+body{
+font-family: Arial;
+background:#f4f4f4;
+text-align:center;
+}
+
+.container{
+background:white;
+padding:20px;
+width:300px;
+margin:auto;
+margin-top:50px;
+border-radius:10px;
+box-shadow:0 0 10px gray;
+}
+
+input{
+padding:8px;
+margin:5px;
+width:80%;
+}
+
+button{
+padding:8px 15px;
+background:#28a745;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#218838;
+}
+
+li{
+list-style:none;
+margin:5px;
+}

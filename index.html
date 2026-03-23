@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Simple Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Expense Tracker</h1>
+
+<h3>Set Budget</h3>
+<input type="number" id="budgetInput" placeholder="Enter Budget">
+<button onclick="setBudget()">Set Budget</button>
+
+<h3>Add Expense</h3>
+<input type="text" id="expenseName" placeholder="Expense name">
+<input type="number" id="expenseAmount" placeholder="Amount">
+<button onclick="addExpense()">Add</button>
+
+<h3>Budget: ₹<span id="budget">0</span></h3>
+<h3>Spent: ₹<span id="spent">0</span></h3>
+<h3>Remaining: ₹<span id="remaining">0</span></h3>
+
+<ul id="expenseList"></ul>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
